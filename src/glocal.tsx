@@ -1072,10 +1072,9 @@ export default function App() {
       `教材形式（複数選択可）: ${draftFormat}`,
       `教材の一行説明: ${draftSummary || "（未入力）"}`,
       `教材の状態（複数選択可能）: ${draftUsage}`,
-      `著作権・公開状態: 自作素材のみ`,
+      `著作権・公開状態：自作素材のみ`,
       `メモ・補足（任意）：${draftMemo || "（なし）"}`,
     ].join("\n");
-");
   }, [
     draftTitle,
     draftUrl,
