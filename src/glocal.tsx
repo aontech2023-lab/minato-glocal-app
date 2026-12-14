@@ -1106,8 +1106,6 @@ export default function App() {
       `選択教材（${bookmarkedMaterials.length}件）：`,
       ...listLines,
     ].join("\n");
-
-");
   }, [lessonTitle, lessonTargetNote, bookmarkedMaterials]);
 
   return (
